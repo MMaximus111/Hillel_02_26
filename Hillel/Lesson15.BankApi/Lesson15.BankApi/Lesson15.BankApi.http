@@ -1,0 +1,6 @@
+@Lesson15.BankApi_HostAddress = http://localhost:5207
+
+GET {{Lesson15.BankApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
